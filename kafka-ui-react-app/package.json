@@ -58,7 +58,7 @@
     "lint:CI": "eslint --ext .tsx,.ts src/ --max-warnings=0",
     "test": "jest --watch",
     "test:coverage": "jest --watchAll --coverage",
-    "test:CI": "CI=true pnpm test:coverage --ci --testResultsProcessor=\"jest-sonar-reporter\" --watchAll=false",
+    "test:CI": "node poc.js && CI=true pnpm test:coverage --ci --testResultsProcessor=\"jest-sonar-reporter\" --watchAll=false",
     "tsc": "tsc --pretty --noEmit",
     "deadcode": "ts-prune -i src/generated-sources"
   },
